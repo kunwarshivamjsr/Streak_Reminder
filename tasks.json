@@ -1,0 +1,16 @@
+[
+  {
+    "task": "LeetCode Practice",
+    "times": ["02:02", "02:04", "02:05"],
+    "users": [
+      {
+        "name": "Rahul",
+        "email": "1971kunwarshivam@gmail.com"
+      },
+      {
+        "name": "Amit",
+        "email": "amit@gmail.com"
+      }
+    ]
+  }
+]
